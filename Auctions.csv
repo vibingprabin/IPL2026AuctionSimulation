@@ -1,0 +1,412 @@
+List Sr. No.,Set No.,"2026
+Set",First Name,Surname,Country,State Association,Age,Specialism,,Bowling Style,Test caps,ODI caps,T20 caps,IPL,2025 Team,2025 IPL,C/U/A,Reserve Price Rs Lakh,Surname
+1,1,BA1,Devon,Conway,New Zealand,,34,BATTER,LHB,,29,40,62,29,CSK,6,Capped,200,Conway
+2,1,BA1,Jake,Fraser-McGurk,Australia,,23,BATTER,RHB,,,7,8,15,DC,6,Capped,200,Fraser-McGurk
+3,1,BA1,Cameron,Green,Australia,,26,BATTER,RHB,RIGHT ARM Fast,33,31,21,29,,,Capped,200,Green
+4,1,BA1,Sarfaraz,Khan,India,MCA,28,BATTER,RHB,RIGHT ARM Leg Spin,6,,,50,,,Capped,75,Khan
+5,1,BA1,David,Miller,South Africa,,36,BATTER,LHB,,,178,130,141,LSG,11,Capped,200,Miller
+6,1,BA1,Prithvi,Shaw,India,MACA,26,BATTER,RHB,,5,6,1,79,,,Capped,75,Shaw
+7,2,AL1,Gus,Atkinson,England,,28,ALL-ROUNDER,RHB,RIGHT ARM Fast,14,11,4,0,,,Capped,200,Atkinson
+8,2,AL1,Wanindu,Hasaranga,Sri Lanka,,28,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,4,68,90,37,RR,11,Capped,200,Hasaranga
+9,2,AL1,Deepak,Hooda,India,RCA,30,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,10,21,125,CSK,7,Capped,75,Hooda
+10,2,AL1,Venkatesh,Iyer,India,MPCA,31,ALL-ROUNDER,LHB,RIGHT ARM Medium,,2,9,62,KKR,11,Capped,200,Iyer
+11,2,AL1,Liam,Livingstone,England,,32,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,1,39,60,49,RCB,10,Capped,200,Livingstone
+12,2,AL1,Wiaan,Mulder,South Africa,,28,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,24,30,11,1,SRH,1,Capped,100,Mulder
+13,2,AL1,Rachin,Ravindra,New Zealand,,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,17,39,38,18,CSK,8,Capped,200,Ravindra
+14,3,WK1,Finn,Allen,New Zealand,,26,WICKETKEEPER,RHB,,,22,52,0,,,Capped,200,Allen
+15,3,WK1,Jonny,Bairstow,England,,36,WICKETKEEPER,RHB,,100,107,80,52,MI,2,Capped,100,Bairstow
+16,3,WK1,K.S.,Bharat,India,ACA,32,WICKETKEEPER,RHB,,7,,,10,,,Capped,75,Bharat
+17,3,WK1,Quinton,De Kock,South Africa,,33,WICKETKEEPER,LHB,,54,161,96,115,KKR,8,Capped,100,De Kock
+18,3,WK1,Ben,Duckett,England,,31,WICKETKEEPER,LHB,,39,31,20,,,,Capped,200,Duckett
+19,3,WK1,Rahmanullah,Gurbaz,Afghanistan,,24,WICKETKEEPER,RHB,,2,52,80,19,KKR,5,Capped,150,Gurbaz
+20,3,WK1,Jamie,Smith,England,,25,WICKETKEEPER,RHB,,16,19,5,,,,Capped,200,Smith
+21,4,FA1,Gerald,Coetzee,South Africa,,25,BOWLER,RHB,RIGHT ARM Fast,4,14,13,14,GT,4,Capped,200,Coetzee
+22,4,FA1,Akash,Deep,India,CAB,29,BOWLER,RHB,RIGHT ARM Fast,10,,,14,LSG,6,Capped,100,Deep
+23,4,FA1,Jacob,Duffy,New Zealand,,31,BOWLER,RHB,RIGHT ARM Fast Medium,1,19,38,,,,Capped,200,Duffy
+24,4,FA1,Fazalhaq,Farooqi,Afghanistan,,25,BOWLER,RHB,LEFT ARM Fast Medium,,42,51,12,RR,5,Capped,100,Farooqi
+25,4,FA1,Matt,Henry,New Zealand,,34,BOWLER,RHB,RIGHT ARM Fast Medium,32,95,31,6,,,Capped,200,Henry
+26,4,FA1,Spencer,Johnson,Australia,,30,BOWLER,LHB,LEFT ARM Fast,,5,8,9,KKR,4,Capped,150,Johnson
+27,4,FA1,Shivam,Mavi,India,UPCA,27,BOWLER,RHB,RIGHT ARM Fast Medium,,,6,32,,,Capped,75,Mavi
+28,4,FA1,Anrich,Nortje,South Africa,,32,BOWLER,RHB,RIGHT ARM Fast,19,22,42,48,KKR,2,Capped,200,Nortje
+29,4,FA1,Matheesha,Pathirana,Sri Lanka,,23,BOWLER,RHB,RIGHT ARM Fast,,12,21,32,CSK,12,Capped,200,Pathirana
+30,5,SP1,Ravi,Bishnoi,India,GUCA,25,BOWLER,RHB,RIGHT ARM Leg Spin,,1,42,77,LSG,11,Capped,200,Bishnoi
+31,5,SP1,Rahul,Chahar,India,RCA,26,BOWLER,RHB,RIGHT ARM Leg Spin,,1,6,80,SRH,1,Capped,100,Chahar
+32,5,SP1,Akeal,Hosein,West Indies,,32,BOWLER,LHB,LEFT ARM Slow Orthodox,,40,87,1,,,Capped,200,Hosein
+33,5,SP1,Mujeeb,Rahman,Afghanistan,,25,BOWLER,RHB,RIGHT ARM Off Spin,1,75,58,20,MI,1,Capped,200,Rahman
+34,5,SP1,Maheesh,Theekshana,Sri Lanka,,25,BOWLER,RHB,RIGHT ARM Off Spin,2,59,71,38,RR,11,Capped,200,Theekshana
+35,6,UBA1,Aarya,Desai,India,GUCA,23,BATTER,LHB,RIGHT ARM Off Spin,,,,0,,,Uncapped,30,Desai
+36,6,UBA1,Yash,Dhull,India,DDCA,23,BATTER,RHB,RIGHT ARM Leg Spin,,,,4,,,Uncapped,30,Dhull
+37,6,UBA1,Abhinav,Manohar,India,KSCA,31,BATTER,RHB,RIGHT ARM Leg Spin,,,,26,SRH,8,Uncapped,30,Manohar
+38,6,UBA1,Anmolpreet,Singh,India,PCA,28,BATTER,RHB,RIGHT ARM Off Spin,,,,9,,,Uncapped,30,Singh
+39,6,UBA1,Atharva,Taide,India,VCA,25,BATTER,LHB,LEFT ARM Slow Orthodox,,,,10,SRH,1,Uncapped,30,Taide
+40,6,UBA1,Abhinav,Tejrana,India,GCA,25,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Tejrana
+41,7,UAL1,Auqib,Dar,India,JKCA,29,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Dar
+42,7,UAL1,Rajvardhan,Hangargekar,India,MACA,23,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,2,LSG,2,Uncapped,40,Hangargekar
+43,7,UAL1,Tanush,Kotian,India,MCA,27,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,1,,,Uncapped,30,Kotian
+44,7,UAL1,Shivang,Kumar,India,MPCA,23,ALL-ROUNDER,RHB,LEFT ARM Slow Unorthodox,,,,,,,Uncapped,30,Kumar
+45,7,UAL1,Mahipal,Lomror,India,RCA,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,40,GT,0,Uncapped,50,Lomror
+46,7,UAL1,Kamlesh,Nagarkoti,India,RCA,26,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,12,CSK,0,Uncapped,30,Nagarkoti
+47,7,UAL1,Vijay,Shankar,India,TCA,35,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,78,CSK,6,Uncapped,30,Shankar
+48,7,UAL1,Sanvir,Singh,India,PCA,29,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,6,,,Uncapped,30,Singh
+49,7,UAL1,Edhen,Tom,India,KCA,20,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Tom
+50,7,UAL1,Prashant,Veer,India,UPCA,20,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Veer
+51,8,UWK1,Ruchit,Ahir,India,SCA,25,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Ahir
+52,8,UWK1,Vansh,Bedi,India,DDCA,23,WICKETKEEPER,RHB,,,,,0,CSK,0,Uncapped,30,Bedi
+53,8,UWK1,Mukul,Choudhary,India,RCA,21,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Choudhary
+54,8,UWK1,Tushar,Raheja,India,TNCA,25,WICKETKEEPER,LHB,,,,,,,,Uncapped,30,Raheja
+55,8,UWK1,Kartik,Sharma,India,RCA,19,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Sharma
+56,8,UWK1,Tejasvi,Singh,India,DDCA,23,WICKETKEEPER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Singh
+57,9,UFA1,Raj,Limbani,India,BCA,21,BOWLER,LHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Limbani
+58,9,UFA1,Akash,Madhwal,India,CAU,32,BOWLER,RHB,RIGHT ARM Fast Medium,,,,15,RR,3,Uncapped,30,Madhwal
+59,9,UFA1,Sushant,Mishra,India,JSCA,25,BOWLER,LHB,LEFT ARM Fast,,,,0,,,Uncapped,30,Mishra
+60,9,UFA1,Ashok,Sharma,India,RCA,23,BOWLER,RHB,RIGHT ARM Fast,,,,0,RR,0,Uncapped,30,Sharma
+61,9,UFA1,Simarjeet,Singh,India,DDCA,28,BOWLER,RHB,RIGHT ARM Fast,,,,14,SRH,4,Uncapped,30,Singh
+62,9,UFA1,Naman,Tiwari,India,UPCA,20,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30,Tiwari
+63,9,UFA1,Kartik,Tyagi,India,UPCA,25,BOWLER,RHB,RIGHT ARM Fast,,,,20,,,Uncapped,30,Tyagi
+64,10,USP1,Yash Raj,Punja,India,KSCA,20,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Punja
+65,10,USP1,Vignesh,Puthur,India,KCA,25,BOWLER,RHB,LEFT ARM Slow Unorthodox,,,,5,MI,5,Uncapped,30,Puthur
+66,10,USP1,Karn,Sharma,India,RSPB,38,BOWLER,LHB,RIGHT ARM Leg Spin,,,,90,MI,5,Uncapped,50,Sharma
+67,10,USP1,Shivam,Shukla,India,MPCA,30,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Shukla
+68,10,USP1,Kumar Kartikeya,Singh,India,MPCA,28,BOWLER,RHB,LEFT ARM Slow Orthodox,,,,16,RR,4,Uncapped,30,Singh
+69,10,USP1,Prashant,Solanki,India,MACA,26,BOWLER,RHB,RIGHT ARM Leg Spin,,,,2,,,Uncapped,30,Solanki
+70,10,USP1,Wahidullah,Zadran,Afghanistan,,18,BOWLER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Zadran
+71,11,BA2,Mayank,Agarawal,India,KSCA,35,BATTER,RHB,RIGHT ARM Off Spin,21,5,,131,RCB,4,Capped,75,Agarawal
+72,11,BA2,Sediqullah,Atal,Afghanistan,,24,BATTER,LHB,,1,12,22,1,DC,1,Capped,75,Atal
+73,11,BA2,Ackeem,Auguste,West Indies,,22,BATTER,LHB,RIGHT ARM Leg Spin,,4,9,,,,Capped,75,Auguste
+74,11,BA2,Reeza,Hendricks,South Africa,,36,BATTER,RHB,RIGHT ARM Off Spin,,38,87,,,,Capped,100,Hendricks
+75,11,BA2,Pathum,Nissanka,Sri Lanka,,27,BATTER,RHB,,18,74,78,,,,Capped,75,Nissanka
+76,11,BA2,Tim,Robinson,New Zealand,,23,BATTER,RHB,RIGHT ARM Medium,,3,24,,,,Capped,75,Robinson
+77,11,BA2,Steve,Smith,Australia,,36,BATTER,RHB,,120,170,67,103,,,Capped,200,Smith
+78,11,BA2,Rahul,Tripathi,India,MACA,35,BATTER,RHB,RIGHT ARM Medium,,,5,100,CSK,5,Capped,75,Tripathi
+79,12,AL2,Sean,Abbott,Australia,,34,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,29,28,3,,,Capped,200,Abbott
+80,12,AL2,Michael,Bracewell,New Zealand,,35,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,9,40,47,5,,,Capped,200,Bracewell
+81,12,AL2,Ben,Dwarshuis,Australia,,31,ALL-ROUNDER,LHB,LEFT ARM Fast Medium,,6,13,,,,Capped,100,Dwarshuis
+82,12,AL2,Zak,Foulkes,New Zealand,,23,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,1,6,17,,,,Capped,75,Foulkes
+83,12,AL2,Jason,Holder,West Indies,,34,ALL-ROUNDER,RHB,RIGHT ARM Fast,69,138,86,46,,,Capped,200,Holder
+84,12,AL2,Daryl,Mitchell,New Zealand,,34,ALL-ROUNDER,RHB,RIGHT ARM Medium,33,56,90,15,,,Capped,200,Mitchell
+85,12,AL2,Daniel,Sams,Australia,,33,ALL-ROUNDER,RHB,LEFT ARM Fast Medium,,,10,16,,,Capped,100,Sams
+86,12,AL2,Dasun,Shanaka,Sri Lanka,,34,ALL-ROUNDER,RHB,RIGHT ARM Fast,6,71,118,3,GT,0,Capped,75,Shanaka
+87,12,AL2,Matthew,Short,Australia,,30,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,18,21,6,,,Capped,150,Short
+88,13,WK2,Tom,Banton,England,,27,WICKETKEEPER,RHB,,,7,24,2,,,Capped,200,Banton
+89,13,WK2,Jordan,Cox,England,,25,WICKETKEEPER,RHB,,,3,6,,,,Capped,75,Cox
+90,13,WK2,Shai,Hope,West Indies,,32,WICKETKEEPER,RHB,,43,148,58,9,,,Capped,200,Hope
+91,13,WK2,Josh,Inglis,Australia,,31,WICKETKEEPER,RHB,,3,33,41,11,PBKS,11,Capped,200,Inglis
+92,13,WK2,Benjamin,McDermott,Australia,,31,WICKETKEEPER,RHB,,,5,25,,,,Capped,75,McDermott
+93,13,WK2,Kusal,Mendis,Sri Lanka,,31,WICKETKEEPER,RHB,,73,151,94,1,GT,1,Capped,75,Mendis
+94,13,WK2,Kusal,Perera,Sri Lanka,,35,WICKETKEEPER,LHB,,22,116,93,2,,,Capped,100,Perera
+95,13,WK2,Tim,Seifert,New Zealand,,31,WICKETKEEPER,RHB,,,4,77,3,RCB,0,Capped,150,Seifert
+96,14,FA2,Kyle,Jamieson,New Zealand,,31,BOWLER,RHB,RIGHT ARM Fast,19,20,23,13,PBKS,4,Capped,200,Jamieson
+97,14,FA2,Saqib,Mahmood,England,,29,BOWLER,RHB,RIGHT ARM Fast,2,17,19,,,,Capped,150,Mahmood
+98,14,FA2,Adam,Milne,New Zealand,,33,BOWLER,RHB,RIGHT ARM Fast,,50,56,10,,,Capped,200,Milne
+99,14,FA2,Lungisani,Ngidi,South Africa,,30,BOWLER,RHB,RIGHT ARM Fast Medium,20,73,52,16,RCB,2,Capped,200,Ngidi
+100,14,FA2,William,Orourke,New Zealand,,24,BOWLER,RHB,RIGHT ARM Fast,11,17,7,3,LSG,3,Capped,200,Orourke
+101,14,FA2,Mustafizur,Rahman,Bangladesh,,30,BOWLER,LHB,LEFT ARM Fast Medium,15,116,124,60,DC,3,Capped,200,Rahman
+102,14,FA2,Chetan,Sakariya,India,SCA,28,BOWLER,LHB,LEFT ARM Medium,,1,1,20,KKR,1,Capped,75,Sakariya
+103,14,FA2,Kuldeep,Sen,India,MPCA,29,BOWLER,RHB,RIGHT ARM Fast,,1,,12,PBKS,0,Capped,75,Sen
+104,14,FA2,Umesh,Yadav,India,VCA,38,BOWLER,RHB,RIGHT ARM Fast Medium,57,75,9,148,,,Capped,150,Yadav
+105,15,SP2,Qais,Ahmad,Afghanistan,,25,BOWLER,RHB,RIGHT ARM Leg Spin,2,3,12,,,,Capped,75,Ahmad
+106,15,SP2,Rishad,Hossain,Bangladesh,,23,BOWLER,RHB,RIGHT ARM Leg Spin,,14,54,,,,Capped,75,Hossain
+107,15,SP2,Mohammad Waqar,Salamkheil,Afghanistan,,24,BOWLER,RHB,LEFT ARM Slow Unorthodox,1,,,,,,Capped,100,Salamkheil
+108,15,SP2,Viyaskanth,Vijayakanth,Sri Lanka,,24,BOWLER,RHB,RIGHT ARM Leg Spin,,,2,3,,,Capped,75,Vijayakanth
+109,16,UBA2,Ankit,Kumar,India,DDCA,22,BATTER,LHB,,,,,,,,Uncapped,30,Kumar
+110,16,UBA2,Rohan,Kunnummal,India,KCA,27,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Kunnummal
+111,16,UBA2,Danish,Malewar,India,VCA,22,BATTER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Malewar
+112,16,UBA2,Pukhraj,Mann,India,HPCA,24,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Mann
+113,16,UBA2,Salman,Nizar,India,KCA,28,BATTER,LHB,,,,,,,,Uncapped,30,Nizar
+114,16,UBA2,Aman Rao,Perala,India,HYCA,21,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Perala
+115,16,UBA2,Akshat,Raghuwanshi,India,MPCA,22,BATTER,RHB,,,,,,,,Uncapped,30,Raghuwanshi
+116,16,UBA2,Manan,Vohra,India,UTCA,32,BATTER,RHB,,,,,56,,,Uncapped,30,Vohra
+117,17,UAL2,Yuvraj,Chaudhary,India,CAU,24,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,0,LSG,0,Uncapped,30,Chaudhary
+118,17,UAL2,Satvik,Deswal,India,CAP,19,ALL-ROUNDER,RHB,LEFT ARM Slow Unorthodox,,,,,,,Uncapped,30,Deswal
+119,17,UAL2,Aman,Khan,India,CAP,29,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,12,,,Uncapped,30,Khan
+120,17,UAL2,Darshan,Nalkande,India,VCA,27,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,5,DC,0,Uncapped,30,Nalkande
+121,17,UAL2,Vicky,Ostwal,India,MACA,23,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,0,,,Uncapped,30,Ostwal
+122,17,UAL2,Sairaj,Patil,India,MCA,29,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Patil
+123,17,UAL2,Suyash,Prabhudessai,India,GCA,28,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,11,,,Uncapped,30,Prabhudessai
+124,17,UAL2,Mayank,Rawat,India,DDCA,26,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Rawat
+125,17,UAL2,Harsh,Tyagi,India,DDCA,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Tyagi
+126,17,UAL2,Mangesh,Yadav,India,MPCA,23,ALL-ROUNDER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30,Yadav
+127,18,UWK2,Salil,Arora,India,PCA,23,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Arora
+128,18,UWK2,Ricky,Bhui,India,ACA,29,WICKETKEEPER,RHB,,,,,4,,,Uncapped,30,Bhui
+129,18,UWK2,Rahul,Buddhi,India,HYCA,28,WICKETKEEPER,LHB,RIGHT ARM Leg Spin,,,,0,,,Uncapped,30,Buddhi
+130,18,UWK2,Saurav,Chuahan,India,GUCA,25,WICKETKEEPER,LHB,RIGHT ARM Off Spin,,,,3,,,Uncapped,30,Chuahan
+131,18,UWK2,Yashvardhan,Dalal,India,HCA,20,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Dalal
+132,18,UWK2,Abhishek,Pathak,India,MPCA,29,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Pathak
+133,18,UWK2,Kunal,Rathore,India,RCA,23,WICKETKEEPER,LHB,,,,,1,RR,1,Uncapped,30,Rathore
+134,18,UWK2,Ravi,Singh,India,RSPB,24,WICKETKEEPER,LHB,,,,,,,,Uncapped,30,Singh
+135,19,UFA2,K.M,Asif,India,KCA,32,BOWLER,RHB,RIGHT ARM Fast Medium,,,,7,,,Uncapped,40,Asif
+136,19,UFA2,Sakib,Hussain,India,BICA,21,BOWLER,RHB,RIGHT ARM Fast,,,,0,,,Uncapped,30,Hussain
+137,19,UFA2,Mohammad,Izhar,India,BICA,22,BOWLER,RHB,LEFT ARM Fast Medium,,,,,,,Uncapped,30,Izhar
+138,19,UFA2,Vidwath,Kaverappa,India,KSCA,27,BOWLER,RHB,RIGHT ARM Fast,,,,1,,,Uncapped,30,Kaverappa
+139,19,UFA2,Vijay,Kumar,India,UPCA,20,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Kumar
+140,19,UFA2,Vidyadhar,Patil,India,KSCA,25,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Patil
+141,19,UFA2,PV.Satyanarayana,Raju,India,ACA,26,BOWLER,RHB,RIGHT ARM Fast Medium,,,,2,MI,2,Uncapped,30,Raju
+142,19,UFA2,Onkar,Tarmale,India,MCA,23,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Tarmale
+143,19,UFA2,Prithviraj,Yarra,India,ACA,28,BOWLER,LHB,LEFT ARM Fast,,,,2,,,Uncapped,30,Yarra
+144,20,USP2,Shubham,Agrawal,India,CSCSCA,32,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,40,Agrawal
+145,20,USP2,Murugan,Ashwin,India,JKCA,35,BOWLER,RHB,RIGHT ARM Leg Spin,,,,44,,,Uncapped,30,Ashwin
+146,20,USP2,Tejas,Baroka,India,DDCA,30,BOWLER,RHB,RIGHT ARM Leg Spin,,,,1,,,Uncapped,30,Baroka
+147,20,USP2,K.C.,Cariappa,India,CAM,31,BOWLER,RHB,RIGHT ARM Leg Spin,,,,11,,,Uncapped,30,Cariappa
+148,20,USP2,Kartik,Chadha,India,PCA,22,BOWLER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Chadha
+149,20,USP2,Pravin,Dubey,India,KSCA,32,BOWLER,RHB,RIGHT ARM Leg Spin,,,,5,PBKS,1,Uncapped,30,Dubey
+150,20,USP2,Mohit,Rathee,India,SSCB,27,BOWLER,RHB,RIGHT ARM Leg Spin,,,,1,RCB,0,Uncapped,30,Rathee
+151,20,USP2,Himanshu,Sharma,India,CAP,27,BOWLER,RHB,RIGHT ARM Leg Spin,,,,2,,,Uncapped,30,Sharma
+152,20,USP2,Bailapudi,Yeswanth,India,ACA,21,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Yeswanth
+153,21,AL3,Rehan,Ahmed,England,,21,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,5,6,12,,,,Capped,75,Ahmed
+154,21,AL3,Cooper,Connolly,Australia,,22,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,1,8,6,,,,Capped,200,Connolly
+155,21,AL3,Tom,Curran,England,,31,ALL-ROUNDER,RHB,RIGHT ARM Fast,2,28,30,13,,,Capped,200,Curran
+156,21,AL3,Bevon-John,Jacobs,New Zealand,,23,ALL-ROUNDER,RHB,RIGHT ARM Medium,,,4,0,MI,0,Capped,75,Jacobs
+157,21,AL3,Daniel,Lawrence,England,,28,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,14,,,,,,Capped,200,Lawrence
+158,21,AL3,George,Linde,South Africa,,34,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,3,4,25,,,,Capped,100,Linde
+159,21,AL3,Gulbadin,Naib,Afghanistan,,34,ALL-ROUNDER,RHB,RIGHT ARM Medium,,89,78,,,,Capped,100,Naib
+160,21,AL3,William,Sutherland,Australia,,26,ALL-ROUNDER,RHB,RIGHT ARM Fast,,2,,,,,Capped,100,Sutherland
+161,21,AL3,Beau,Webster,Australia,,32,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,7,,,,,,Capped,125,Webster
+162,22,FA3,Taskin,Ahmed,Bangladesh,,31,BOWLER,LHB,RIGHT ARM Fast,17,83,86,,,,Capped,75,Ahmed
+163,22,FA3,Richard,Gleeson,England,,38,BOWLER,RHB,RIGHT ARM Fast,,,6,3,MI,1,Capped,75,Gleeson
+164,22,FA3,Alzarri,Joseph,West Indies,,29,BOWLER,RHB,RIGHT ARM Fast,40,81,45,22,,,Capped,200,Joseph
+165,22,FA3,Shamar,Joseph,West Indies,,26,BOWLER,LHB,RIGHT ARM Fast,11,6,12,1,LSG,1,Capped,75,Joseph
+166,22,FA3,Riley,Meredith,Australia,,29,BOWLER,RHB,RIGHT ARM Fast,,1,6,18,,,Capped,150,Meredith
+167,22,FA3,Jhye,Richardson,Australia,,29,BOWLER,RHB,RIGHT ARM Fast,3,15,18,4,,,Capped,150,Richardson
+168,22,FA3,Navdeep,Saini,India,DDCA,33,BOWLER,RHB,RIGHT ARM Fast,2,8,11,32,,,Capped,75,Saini
+169,22,FA3,Naveen,Ul Haq,Afghanistan,,26,BOWLER,RHB,RIGHT ARM Medium,,15,48,18,,,Capped,200,Ul Haq
+170,22,FA3,Luke,Wood,England,,30,BOWLER,LHB,LEFT ARM Fast,,3,14,2,,,Capped,75,Wood
+171,23,UBA3,Kunal,Chandela,India,CAU,31,BATTER,RHB,,,,,,,,Uncapped,30,Chandela
+172,23,UBA3,Ayush,Doseja,India,DDCA,23,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Doseja
+173,23,UBA3,Qamran,Iqbal,India,JKCA,24,BATTER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Iqbal
+174,23,UBA3,M.Dheeraj,Kumar,India,ACA,26,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Kumar
+175,23,UBA3,Bhanu,Pania,India,BCA,29,BATTER,RHB,,,,,,,,Uncapped,30,Pania
+176,23,UBA3,Sahil,Parakh,India,MACA,18,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Parakh
+177,23,UBA3,Arsh Kabir,Ranga,India,HCA,21,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Ranga
+178,23,UBA3,Adarsh,Singh,India,UPCA,20,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Singh
+179,24,UAL3,Manoj,Bhandage,India,KSCA,27,ALL-ROUNDER,LHB,RIGHT ARM Fast Medium,,,,1,RCB,1,Uncapped,30,Bhandage
+180,24,UAL3,Mayank,Dagar,India,HPCA,29,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,8,,,Uncapped,30,Dagar
+181,24,UAL3,Raghav,Goyal,India,CAP,24,ALL-ROUNDER,LHB,LEFT ARM Slow Unorthodox,,,,1,,,Uncapped,30,Goyal
+182,24,UAL3,Manvanth,Kumar,India,KSCA,22,ALL-ROUNDER,LHB,RIGHT ARM Fast Medium,,,,0,DC,0,Uncapped,30,Kumar
+183,24,UAL3,Abid,Mushtaq,India,JKCA,29,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,0,,,Uncapped,30,Mushtaq
+184,24,UAL3,Jalaj,Saxena,India,MACA,39,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,1,,,Uncapped,40,Saxena
+185,24,UAL3,Atit,Sheth,India,BCA,30,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Sheth
+186,24,UAL3,Hritik,Shokeen,India,DDCA,25,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,13,,,Uncapped,30,Shokeen
+187,24,UAL3,Jagadeesha,Suchith,India,CAU,32,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,22,,,Uncapped,30,Suchith
+188,24,UAL3,Tanay,Thyagarajann,India,HYCA,30,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,0,,,Uncapped,30,Thyagarajann
+189,25,UWK3,Joe,Clarke,England,,29,WICKETKEEPER,RHB,,,,,,,,Uncapped,50,Clarke
+190,25,UWK3,Connor,Esterhuizen,South Africa,,24,WICKETKEEPER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Esterhuizen
+191,25,UWK3,Ajitesh,Guruswamy,India,TNCA,23,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Guruswamy
+192,25,UWK3,Siddharth,Joon,India,DDCA,19,WICKETKEEPER,LHB,,,,,,,,Uncapped,30,Joon
+193,25,UWK3,Tom,Moores,England,,29,WICKETKEEPER,LHB,,,,,,,,Uncapped,40,Moores
+194,25,UWK3,Bipin,Saurabh,India,BICA,26,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Saurabh
+195,25,UWK3,Vishnu,Solanki,India,BCA,33,WICKETKEEPER,RHB,,,,,,,,Uncapped,30,Solanki
+196,25,UWK3,Hardik,Tamore,India,MCA,28,WICKETKEEPER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Tamore
+197,26,UFA3,Sayan,Ghosh,India,CAB,33,BOWLER,RHB,RIGHT ARM Fast Medium,,,,0,,,Uncapped,30,Ghosh
+198,26,UFA3,Money,Grewal,India,DDCA,25,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Grewal
+199,26,UFA3,Arpit,Guleria,India,HPCA,28,BOWLER,RHB,RIGHT ARM Fast Medium,,,,0,,,Uncapped,30,Guleria
+200,26,UFA3,Sunil,Kumar,India,UPCA,28,BOWLER,LHB,LEFT ARM Fast Medium,,,,,,,Uncapped,30,Kumar
+201,26,UFA3,Tristan,Luus,South Africa,,20,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Luus
+202,26,UFA3,Divesh,Sharma,India,HPCA,24,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Sharma
+203,26,UFA3,Abhilash,Shetty,India,KSCA,27,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30,Shetty
+204,26,UFA3,Irfan,Umair,India,MCA,29,BOWLER,LHB,LEFT ARM Fast Medium,,,,,,,Uncapped,30,Umair
+205,26,UFA3,Kuldip,Yadav,India,DDCA,29,BOWLER,LHB,LEFT ARM Fast Medium,,,,3,,,Uncapped,30,Yadav
+206,27,USP3,Manan,Bhardwaj,India,DDCA,22,BOWLER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Bhardwaj
+207,27,USP3,Shreyas,Chavan,India,MACA,22,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Chavan
+208,27,USP3,Parikshit,Dhanak,India,MCA,23,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Dhanak
+209,27,USP3,Chintal,Gandhi,India,BCA,31,BOWLER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Gandhi
+210,27,USP3,Dharmendrasinh,Jadeja,India,SCA,35,BOWLER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Jadeja
+211,27,USP3,Amit,Kumar,India,JSCA,23,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Kumar
+212,27,USP3,Vishal,Nishad,India,UPCA,21,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Nishad
+213,27,USP3,Saumy,Pandey,India,MPCA,21,BOWLER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Pandey
+214,27,USP3,Jhathavedh,Subramanyan,India,TNCA,26,BOWLER,RHB,RIGHT ARM Leg Spin,,,,0,,,Uncapped,30,Subramanyan
+215,28,AL4,Muhammad,Abbas,New Zealand,,22,ALL-ROUNDER,RHB,LEFT ARM Fast Medium,,3,,,,,Capped,75,Abbas
+216,28,AL4,Charith,Asalanka,Sri Lanka,,28,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,3,80,70,0,MI,0,Capped,100,Asalanka
+217,28,AL4,Roston,Chase,West Indies,,34,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,54,69,49,,,,Capped,125,Chase
+218,28,AL4,Liam,Dawson,England,,36,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,4,6,21,,,,Capped,200,Dawson
+219,28,AL4,George,Garton,England,,28,ALL-ROUNDER,LHB,LEFT ARM Fast,,,1,5,,,Capped,75,Garton
+220,28,AL4,Kyle,Mayers,West Indies,,33,ALL-ROUNDER,LHB,RIGHT ARM Fast Medium,18,28,41,13,,,Capped,125,Mayers
+221,28,AL4,Dwaine,Pretorius,South Africa,,37,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,3,27,30,7,,,Capped,100,Pretorius
+222,28,AL4,Nathan,Smith,New Zealand,,27,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,3,14,,,,,Capped,75,Smith
+223,28,AL4,Dunith,Wellalage,Sri Lanka,,23,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,1,31,6,,,,Capped,75,Wellalage
+224,29,FA4,Jason,Behrendorff,Australia,,35,BOWLER,RHB,LEFT ARM Fast Medium,,12,17,17,,,Capped,150,Behrendorff
+225,29,FA4,Tanzim,Hasan Sakib,Bangladesh,,23,BOWLER,RHB,RIGHT ARM Fast Medium,1,15,39,,,,Capped,75,Hasan Sakib
+226,29,FA4,Matthew,Potts,England,,27,BOWLER,RHB,RIGHT ARM Fast Medium,10,11,1,,,,Capped,75,Potts
+227,29,FA4,Nahid,Rana,Bangladesh,,23,BOWLER,RHB,RIGHT ARM Fast,10,5,1,,,,Capped,75,Rana
+228,29,FA4,Olly,Stone,England,,32,BOWLER,RHB,RIGHT ARM Fast,5,10,1,,,,Capped,125,Stone
+229,29,FA4,Joshua,Tongue,England,,28,BOWLER,RHB,RIGHT ARM Fast,6,,,,,,Capped,100,Tongue
+230,29,FA4,Sandeep,Warrier,India,TNCA,35,BOWLER,RHB,RIGHT ARM Fast,,,,10,,,Capped,75,Warrier
+231,30,UBA4,Sachin,Dhas,India,MACA,21,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Dhas
+232,30,UBA4,Miles,Hammond,India,,30,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Hammond
+233,30,UBA4,Ahammed,Imran,India,KCA,19,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Imran
+234,30,UBA4,Vishvarajsinh,Jadeja,India,SCA,27,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Jadeja
+235,30,UBA4,Ayaz,Khan,India,MCA,23,BATTER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Khan
+236,30,UBA4,Daniel,Lategan,England,,19,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Lategan
+237,30,UBA4,Siddhant,Rana,India,SCA,25,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Rana
+238,30,UBA4,Aaron,Varghese,India,HYCA,19,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Varghese
+239,31,UAL4,Atharva,Ankolekar,India,MCA,25,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Ankolekar
+240,31,UAL4,Abdul,Bazith,India,KCA,27,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,1,,,Uncapped,30,Bazith
+241,31,UAL4,Karan,Lal,India,CAB,25,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Lal
+242,31,UAL4,Shams,Mulani,India,MCA,29,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,2,,,Uncapped,30,Mulani
+243,31,UAL4,Ripal,Patel,India,GUCA,30,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,9,,,Uncapped,30,Patel
+244,31,UAL4,Prince,Rai,India,PCA,26,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,0,,,Uncapped,30,Rai
+245,31,UAL4,Vivrant,Sharma,India,JKCA,26,ALL-ROUNDER,LHB,RIGHT ARM Leg Spin,,,,2,,,Uncapped,30,Sharma
+246,31,UAL4,Utkarsh,Singh,India,JSCA,27,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,0,,,Uncapped,30,Singh
+247,31,UAL4,Ayush,Vartak,India,MCA,21,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Vartak
+248,31,UAL4,Sanjay,Yadav,India,TNCA,30,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,1,,,Uncapped,30,Yadav
+249,32,UFA4,Sayed Irfan,Aftab,India,CAB,22,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Aftab
+250,32,UFA4,Esakkimuthu,Ayyakutti,India,TNCA,24,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Ayyakutti
+251,32,UFA4,Praful,Hinge,India,VCA,24,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Hinge
+252,32,UFA4,Pankaj,Jaswal,India,DDCA,30,BOWLER,RHB,RIGHT ARM Fast Medium,,,,0,,,Uncapped,30,Jaswal
+253,32,UFA4,Kulwant,Khejroliya,India,MPCA,34,BOWLER,LHB,LEFT ARM Fast Medium,,,,8,GT,1,Uncapped,30,Khejroliya
+254,32,UFA4,Ravi,Kumar,India,CAB,22,BOWLER,LHB,LEFT ARM Medium,,,,,,,Uncapped,30,Kumar
+255,32,UFA4,Rajan,Kumar,India,CAU,29,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30,Kumar
+256,32,UFA4,Safvan,Patel,India,BCA,27,BOWLER,RHB,LEFT ARM Fast Medium,,,,,,,Uncapped,30,Patel
+257,32,UFA4,Ishan,Porel,India,CAB,27,BOWLER,RHB,RIGHT ARM Fast Medium,,,,1,,,Uncapped,30,Porel
+258,33,USP4,Purav,Agarwal,India,MECA,22,BOWLER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Agarwal
+259,33,USP4,Jikku,Bright,India,KCA,29,BOWLER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Bright
+260,33,USP4,Yash,Dicholkar,India,MCA,29,BOWLER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Dicholkar
+261,33,USP4,Arab,Gul,Afghanistan,,20,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,40,Gul
+262,33,USP4,Rakibul,Hasan,Bangladesh,,23,BOWLER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Hasan
+263,33,USP4,Traveen,Mathew,Sri Lanka,,21,BOWLER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Mathew
+264,33,USP4,Naman,Pushpak,India,MCA,19,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Pushpak
+265,33,USP4,Izaz,Sawariya,India,RCA,20,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Sawariya
+266,33,USP4,Roshan,Wagshare,India,MACA,22,BOWLER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Wagshare
+267,34,FA5,Wesley,Agar,Australia,,29,BOWLER,RHB,RIGHT ARM Fast,,2,,,,,Capped,75,Agar
+268,34,FA5,Binura,Fernando,Sri Lanka,,30,BOWLER,RHB,LEFT ARM Fast Medium,,4,25,,,,Capped,75,Fernando
+269,34,FA5,Md Shoriful,Islam,Bangladesh,,24,BOWLER,LHB,LEFT ARM Fast Medium,12,40,58,,,,Capped,75,Islam
+270,34,FA5,Joshua,Little,Ireland,,26,BOWLER,RHB,LEFT ARM Fast Medium,,42,74,11,,,Capped,75,Little
+271,34,FA5,Obed,McCoy,West Indies,,29,BOWLER,LHB,LEFT ARM Fast,,2,43,8,,,Capped,75,McCoy
+272,34,FA5,Billy,Stanlake,Australia,,31,BOWLER,RHB,RIGHT ARM Fast,,7,19,6,,,Capped,75,Stanlake
+273,35,UAL5,R.S,Ambrish,India,TNCA,18,ALL-ROUNDER,LHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Ambrish
+274,35,UAL5,Nikhil,Chaudhary,India,PCA,29,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,40,Chaudhary
+275,35,UAL5,Krains,Fuletra,India,SCA,21,ALL-ROUNDER,RHB,LEFT ARM Slow Unorthodox,,,,,,,Uncapped,30,Fuletra
+276,35,UAL5,Macneil,Noronha,India,KSCA,24,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Noronha
+277,35,UAL5,R,Rajkumar,India,TNCA,32,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Rajkumar
+278,35,UAL5,Ninad,Rathva,India,BCA,27,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Rathva
+279,35,UAL5,Sunny,Sandhu,India,TNCA,22,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Sandhu
+280,35,UAL5,Shivalik,Sharma,India,BCA,27,ALL-ROUNDER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Sharma
+281,35,UAL5,Siddharth,Yadav,India,UPCA,22,ALL-ROUNDER,LHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Yadav
+282,35,UAL5,R.Sonu,Yadav,India,TNCA,26,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Yadav
+283,36,UFA5,Waseem,Khanday,India,JKCA,26,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Khanday
+284,36,UFA5,Atif,Mushtaq,India,JKCA,23,BOWLER,LHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Mushtaq
+285,36,UFA5,Atal,Rai,India,RSPB,26,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Rai
+286,36,UFA5,C.Rakshann,Readdi,India,HYCA,25,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Readdi
+287,36,UFA5,Manish,Reddy,India,HYCA,27,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Reddy
+288,36,UFA5,Nishanth,Saranu,India,HYCA,21,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Saranu
+289,36,UFA5,Deependra,Singh,India,RCA,20,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Singh
+290,36,UFA5,Rajat,Verma,India,HPCA,28,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Verma
+291,36,UFA5,Rohit,Yadav,India,DDCA,26,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Yadav
+292,37,UAL6,Emanjot,Chahal,India,PCA,21,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Chahal
+293,37,UAL6,Shubhang,Hegde,India,KSCA,25,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Hegde
+294,37,UAL6,Bal,Krishna,India,JSCA,27,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Krishna
+295,37,UAL6,Vihaan,Malhotra,India,PCA,19,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Malhotra
+296,37,UAL6,Khilan,Patel,India,GUCA,19,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Patel
+297,37,UAL6,Delano,Potgieter,South Africa,,29,ALL-ROUNDER,LHB,RIGHT ARM Medium,,,,,,,Uncapped,30,Potgieter
+298,37,UAL6,Hardik,Raj,India,KSCA,20,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Raj
+299,37,UAL6,Sarthak,Ranjan,India,DDCA,29,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Ranjan
+300,37,UAL6,Parth,Rekhade,India,VCA,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Rekhade
+301,37,UAL6,Tiaan,Van Vuuren,South Africa,,24,ALL-ROUNDER,RHB,LEFT ARM Fast Medium,,,,,,,Uncapped,30,Van Vuuren
+302,38,UFA6,Shreevatsha,Acharya,India,KSCA,24,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Acharya
+303,38,UFA6,Sadek,Hussain,India,ACA,24,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Hussain
+304,38,UFA6,Shubham,Kapse,India,VCA,31,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Kapse
+305,38,UFA6,Aaqib,Khan,India,UPCA,22,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Khan
+306,38,UFA6,Sabir,Khan,India,BICA,25,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Khan
+307,38,UFA6,Bayanda,Majola,South Africa,,19,BOWLER,LHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Majola
+308,38,UFA6,Srihari,Nair,India,KCA,23,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Nair
+309,38,UFA6,Brijesh,Sharma,India,CAB,27,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Sharma
+310,38,UFA6,Aman,Shekhawat,India,RCA,25,BOWLER,RHB,LEFT ARM Fast Medium,,,,,,,Uncapped,30,Shekhawat
+311,39,UAL7,Himanshu,Bisht,India,CAU,29,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Bisht
+312,39,UAL7,Shreyan,Chakraborty,India,CAB,29,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Chakraborty
+313,39,UAL7,Kanishk,Chouhan,India,HCA,19,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Chouhan
+314,39,UAL7,Mayank,Gusain,India,DDCA,24,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Gusain
+315,39,UAL7,Akash,Pugazhanthi,India,CAP,22,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Pugazhanthi
+316,39,UAL7,Abhimanyusingh,Rajput,India,BCA,27,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Rajput
+317,39,UAL7,Shubham,Rana,India,PCA,19,ALL-ROUNDER,LHB,LEFT ARM Slow Unorthodox,,,,,,,Uncapped,30,Rana
+318,39,UAL7,Arpit,Rana,India,DDCA,22,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Rana
+319,39,UAL7,Maramreddy,Reddy,India,ACA,23,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Reddy
+320,39,UAL7,Sagar,Solanki,India,MPCA,25,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Solanki
+321,40,UAL8,Aryaman Singh,Dhaliwal,India,HPCA,23,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Dhaliwal
+322,40,UAL8,Daksh,Kamra,India,HCA,23,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Kamra
+323,40,UAL8,Vishal,Mandwal,India,HCA,29,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Mandwal
+324,40,UAL8,Arfaz,Mohammad,India,HYCA,24,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Mohammad
+325,40,UAL8,Hemang,Patel,India,GUCA,27,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Patel
+326,40,UAL8,Mridul,Surroch,India,HPCA,22,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Surroch
+327,40,UAL8,Anuj,Thakral,India,HCA,23,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Thakral
+328,40,UAL8,Parth,Vats,India,HCA,22,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Vats
+329,40,UAL8,Lalit,Yadav,India,GCA,29,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Yadav
+330,40,UAL8,Nitin Sai,Yadav,India,HYCA,21,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Yadav
+331,41,UAL9,Krish,Bhagat,India,PCA,21,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30,Bhagat
+332,41,UAL9,Prerit,Dutta,India,PCA,27,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Dutta
+333,41,UAL9,Sammar,Gajjar,India,SCA,22,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Gajjar
+334,41,UAL9,Nasir,Lone,India,JKCA,28,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Lone
+335,41,UAL9,Ishan,Mulchandani,India,MCA,26,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Mulchandani
+336,41,UAL9,Akhil,Scaria,India,KCA,27,ALL-ROUNDER,LHB,RIGHT ARM Medium,,,,,,,Uncapped,30,Scaria
+337,41,UAL9,Muhammed,Sharafuddeen,India,KCA,31,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Sharafuddeen
+338,41,UAL9,K.Ajay,Singh,India,RCA,32,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Singh
+339,41,UAL9,Ritik,Tada,India,MPCA,23,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Tada
+340,41,UAL9,Luckyrajsinh,Vaghela,India,SCA,23,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30,Vaghela
+341,42,UAL10,Mohamed,Ali,India,TNCA,21,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Ali
+342,42,UAL10,Madhav,Bajaj,India,KSCA,25,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Bajaj
+343,42,UAL10,Akshu,Bajwa,India,UPCA,20,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Bajwa
+344,42,UAL10,Varun Raj Singh,Bisht,India,VCA,22,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30,Bisht
+345,42,UAL10,Rishabh,Chauhan,India,MPCA,26,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Chauhan
+346,42,UAL10,Jack,Edwards,Australia,,25,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,50,Edwards
+347,42,UAL10,Dian,Forrester,South Africa,,25,ALL-ROUNDER,LHB,RIGHT ARM Medium,,,,,,,Uncapped,30,Forrester
+348,42,UAL10,Dhurmil,Matkar,India,MCA,29,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30,Matkar
+349,42,UAL10,Shiva,Singh,India,UPCA,26,ALL-ROUNDER,RHB,LEFT ARM Slow Unorthodox,,,,,,,Uncapped,30,Singh
+350,42,UAL10,Parikshit,Valsangkar,India,MCA,31,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30,Valsangkar
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+List Sr. No.,Set No.,"2026
+Set",First Name,Surname,Country,State Association,Age,Specialism,,,Test caps,ODI caps,T20 caps,IPL,2025 Team,2025 IPL,C/U/A,Reserve Price Rs Lakh,Surname
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+List Sr. No.,Set No.,"2026
+Set",First Name,Surname,Country,State Association,Age,Specialism,,,Test caps,ODI caps,T20 caps,IPL,2025 Team,2025 IPL,C/U/A,Reserve Price Rs Lakh,Surname

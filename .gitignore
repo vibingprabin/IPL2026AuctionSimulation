@@ -1,0 +1,17 @@
+# R specific
+.Rhistory
+.Rproj.user
+.RData
+.Ruserdata
+*.Rproj
+
+# Large data files
+Rplots.pdf
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,244 @@
+Team,Status,Player,Role,Deduction,Overseas?,Batting_Style,Bowling_Style
+CSK,Squad,Ruturaj Gaikwad,Batter,1800,No,RHB,RIGHT ARM Off Spin
+CSK,Squad,Sanju Samson,WK-Batter,1800,No,RHB,None
+CSK,Squad,Shivam Dube,All-Rounder,1200,No,LHB,RIGHT ARM Medium
+CSK,Squad,Noor Ahmad,Bowler,1000,Yes,RHB,LEFT ARM Slow Unorthodox
+CSK,Squad,Syed Khaleel Ahmed,Bowler,480,No,RHB,LEFT ARM Fast Medium
+CSK,Squad,MS Dhoni,WK-Batter,400,No,RHB,RIGHT ARM Medium
+CSK,Squad,Anshul Kamboj,All-Rounder,340,No,RHB,RIGHT ARM Fast Medium
+CSK,Squad,Dewald Brevis,Batter,220,Yes,RHB,RIGHT ARM Leg Spin
+CSK,Squad,Gurjapneet Singh,Bowler,220,No,RHB,LEFT ARM Fast Medium
+CSK,Squad,Nathan Ellis,Bowler,200,Yes,RHB,RIGHT ARM Fast Medium
+CSK,Squad,Jamie Overton,All-Rounder,150,Yes,RHB,RIGHT ARM Fast
+CSK,Squad,Mukesh Choudhary,Bowler,30,No,LHB,LEFT ARM Fast Medium
+CSK,Squad,Shreyas Gopal,Bowler,30,No,RHB,RIGHT ARM Leg Spin
+CSK,Squad,Ramakrishna Ghosh,Bowler,30,No,RHB,RIGHT ARM Fast Medium
+CSK,Squad,Ayush Mhatre,Batter,30,No,RHB,RIGHT ARM Off Spin
+CSK,Squad,Urvil Patel,WK-Batter,30,No,RHB,None
+CSK,Released,Matheesha Pathirana,Bowler,1300,Yes,RHB,RIGHT ARM Fast
+CSK,Released,Devon Conway,Batter,625,Yes,LHB,None
+CSK,Released,Rachin Ravindra,All-Rounder,400,Yes,LHB,LEFT ARM Slow Orthodox
+CSK,Released,Rahul Tripathi,Batter,340,No,RHB,RIGHT ARM Medium
+CSK,Released,Sam Curran,All-Rounder,240,Yes,LHB,LEFT ARM Fast Medium
+CSK,Released,Deepak Hooda,All-Rounder,170,No,RHB,RIGHT ARM Off Spin
+CSK,Released,Vijay Shankar,All-Rounder,120,No,RHB,RIGHT ARM Medium
+CSK,Released,Vansh Bedi,All-Rounder,55,No,RHB,RIGHT ARM Off Spin
+CSK,Released,Kamlesh Nagarkoti,Bowler,30,No,RHB,RIGHT ARM Fast
+CSK,Released,Shaik Rasheed,Batter,30,No,RHB,RIGHT ARM Leg Spin
+DC,Squad,Axar Patel,All-Rounder,1650,No,LHB,LEFT ARM Slow Orthodox
+DC,Squad,KL Rahul,WK-Batter,1400,No,RHB,None
+DC,Squad,Kuldeep Yadav,Bowler,1325,No,LHB,LEFT ARM Slow Unorthodox
+DC,Squad,Mitchell Starc,Bowler,1175,Yes,LHB,LEFT ARM Fast
+DC,Squad,T. Natarajan,Bowler,1075,No,LHB,LEFT ARM Fast Medium
+DC,Squad,Tristan Stubbs,Batter,1000,Yes,RHB,RIGHT ARM Off Spin
+DC,Squad,Mukesh Kumar,Bowler,800,No,RHB,RIGHT ARM Fast Medium
+DC,Squad,Nitish Rana,Batter,420,No,LHB,RIGHT ARM Off Spin
+DC,Squad,Abhishek Porel,WK-Batter,400,No,LHB,None
+DC,Squad,Ashutosh Sharma,Batter,380,No,RHB,RIGHT ARM Off Spin
+DC,Squad,Sameer Rizvi,Batter,95,No,RHB,RIGHT ARM Off Spin
+DC,Squad,Dushmantha Chameera,Bowler,75,Yes,RHB,RIGHT ARM Fast
+DC,Squad,Karun Nair,Batter,50,No,RHB,RIGHT ARM Off Spin
+DC,Squad,Vipraj Nigam,Bowler,50,No,RHB,RIGHT ARM Leg Spin
+DC,Squad,Madhav Tiwari,Bowler,40,No,RHB,RIGHT ARM Medium
+DC,Squad,Ajay Mandal,All-Rounder,30,No,LHB,LEFT ARM Slow Orthodox
+DC,Squad,Tripurana Vijay,All-Rounder,30,No,RHB,RIGHT ARM Off Spin
+DC,Released,Jake Fraser-McGurk,Batter,900,Yes,RHB,RIGHT ARM Leg Spin
+DC,Released,Mohit Sharma,Bowler,220,No,RHB,RIGHT ARM Medium
+DC,Released,Faf du Plessis,Batter,200,Yes,RHB,RIGHT ARM Leg Spin
+DC,Released,Sediqullah Atal,Batter,125,Yes,LHB,None
+DC,Released,Darshan Nalkande,Bowler,30,No,RHB,RIGHT ARM Fast Medium
+DC,Released,Manvanth Kumar,Bowler,30,No,RHB,RIGHT ARM Medium
+GT,Squad,Rashid Khan,Bowler,1800,Yes,RHB,RIGHT ARM Leg Spin
+GT,Squad,Shubman Gill,Batter,1650,No,RHB,RIGHT ARM Off Spin
+GT,Squad,Jos Buttler,WK-Batter,1575,Yes,RHB,None
+GT,Squad,Mohammed Siraj,Bowler,1225,No,RHB,RIGHT ARM Fast
+GT,Squad,Kagiso Rabada,Bowler,1075,Yes,LHB,RIGHT ARM Fast
+GT,Squad,Prasidh Krishna,Bowler,950,No,RHB,RIGHT ARM Fast
+GT,Squad,Sai Sudharsan,Batter,850,No,LHB,RIGHT ARM Leg Spin
+GT,Squad,Rahul Tewatia,All-Rounder,400,No,LHB,RIGHT ARM Leg Spin
+GT,Squad,Shahrukh Khan,Batter,400,No,RHB,RIGHT ARM Off Spin
+GT,Squad,Washington Sundar,All-Rounder,320,No,LHB,RIGHT ARM Off Spin
+GT,Squad,R. Sai Kishore,Bowler,200,No,LHB,LEFT ARM Slow Orthodox
+GT,Squad,Glenn Phillips,Batter,200,Yes,RHB,RIGHT ARM Off Spin
+GT,Squad,Gurnoor Singh Brar,Bowler,130,No,LHB,RIGHT ARM Fast Medium
+GT,Squad,Mohd. Arshad Khan,All-Rounder,130,No,LHB,LEFT ARM Medium
+GT,Squad,Ishant Sharma,Bowler,75,No,RHB,RIGHT ARM Fast Medium
+GT,Squad,Jayant Yadav,All-Rounder,75,No,RHB,RIGHT ARM Off Spin
+GT,Squad,Kumar Kushagra,WK-Batter,65,No,RHB,None
+GT,Squad,Anuj Rawat,WK-Batter,30,No,LHB,None
+GT,Squad,Manav Suthar,Bowler,30,No,LHB,LEFT ARM Slow Orthodox
+GT,Squad,Nishant Sindhu,All-Rounder,30,No,LHB,LEFT ARM Slow Orthodox
+GT,Released,Gerald Coetzee,Bowler,240,Yes,RHB,RIGHT ARM Fast
+GT,Released,Mahipal Lomror,All-Rounder,170,No,LHB,LEFT ARM Slow Orthodox
+GT,Released,Dasun Shanaka,All-Rounder,75,Yes,RHB,RIGHT ARM Medium
+GT,Released,Karim Janat,All-Rounder,75,Yes,RHB,RIGHT ARM Medium
+GT,Released,Kulwant Khejroliya,Bowler,30,No,LHB,LEFT ARM Medium
+KKR,Squad,Rinku Singh,Batter,1300,No,LHB,RIGHT ARM Off Spin
+KKR,Squad,Sunil Narine,All-Rounder,1200,Yes,LHB,RIGHT ARM Off Spin
+KKR,Squad,Varun Chakaravarthy,Bowler,1200,No,RHB,RIGHT ARM Leg Spin
+KKR,Squad,Harshit Rana,Bowler,400,No,RHB,RIGHT ARM Fast
+KKR,Squad,Ramandeep Singh,All-Rounder,400,No,RHB,RIGHT ARM Medium
+KKR,Squad,Angkrish Raghuvanshi,Batter,300,No,RHB,LEFT ARM Slow Orthodox
+KKR,Squad,Vaibhav Arora,Bowler,180,No,RHB,RIGHT ARM Fast Medium
+KKR,Squad,Ajinkya Rahane,Batter,150,No,RHB,None
+KKR,Squad,Rovman Powell,Batter,150,Yes,RHB,RIGHT ARM Medium
+KKR,Squad,Umran Malik,Bowler,75,No,RHB,RIGHT ARM Fast
+KKR,Squad,Manish Pandey,Batter,75,No,RHB,RIGHT ARM Off Spin
+KKR,Squad,Anukul Roy,All-Rounder,40,No,LHB,LEFT ARM Slow Orthodox
+KKR,Released,Venkatesh Iyer,All-Rounder,2375,No,LHB,RIGHT ARM Medium
+KKR,Released,Andre Russell,All-Rounder,1200,Yes,RHB,RIGHT ARM Fast
+KKR,Released,Anrich Nortje,Bowler,650,Yes,RHB,RIGHT ARM Fast
+KKR,Released,Quinton de Kock,WK-Batter,360,Yes,LHB,None
+KKR,Released,Spencer Johnson,Bowler,280,Yes,LHB,LEFT ARM Fast
+KKR,Released,Moeen Ali,All-Rounder,200,Yes,LHB,RIGHT ARM Off Spin
+KKR,Released,Rahmanullah Gurbaz,WK-Batter,200,Yes,RHB,None
+KKR,Released,Chetan Sakariya,Bowler,75,No,LHB,LEFT ARM Fast Medium
+KKR,Released,Luvnith Sisodia,WK-Batter,30,No,LHB,None
+LSG,Squad,Rishabh Pant,WK-Batter,2700,No,LHB,None
+LSG,Squad,Nicholas Pooran,WK-Batter,2100,Yes,LHB,RIGHT ARM Off Spin
+LSG,Squad,Mayank Yadav,Bowler,1100,No,RHB,RIGHT ARM Fast
+LSG,Squad,Md Shami (T),Bowler,1000,No,RHB,RIGHT ARM Fast
+LSG,Squad,Avesh Khan,Bowler,975,No,RHB,RIGHT ARM Fast Medium
+LSG,Squad,Abdul Samad,Batter,420,No,RHB,RIGHT ARM Leg Spin
+LSG,Squad,Ayush Badoni,Batter,400,No,RHB,RIGHT ARM Off Spin
+LSG,Squad,Mohsin Khan,Bowler,400,No,LHB,LEFT ARM Fast Medium
+LSG,Squad,Mitchell Marsh,All-Rounder,340,Yes,RHB,RIGHT ARM Medium
+LSG,Squad,Shahbaz Ahmed,All-Rounder,240,No,LHB,LEFT ARM Slow Orthodox
+LSG,Squad,Aiden Markram,Batter,200,Yes,RHB,RIGHT ARM Off Spin
+LSG,Squad,Manimaran Siddharth,Bowler,75,No,RHB,LEFT ARM Slow Orthodox
+LSG,Squad,Matthew Breetzke,WK-Batter,75,Yes,RHB,None
+LSG,Squad,Akash Singh,Bowler,30,No,RHB,LEFT ARM Fast Medium
+LSG,Squad,Arjun Tendulkar,All-Rounder,30,No,LHB,LEFT ARM Medium
+LSG,Squad,Arshin Kulkarni,All-Rounder,30,No,RHB,RIGHT ARM Medium
+LSG,Squad,Digvesh Rathi,Bowler,30,No,RHB,RIGHT ARM Leg Spin
+LSG,Squad,Himmat Singh,Batter,30,No,RHB,RIGHT ARM Off Spin
+LSG,Squad,Prince Yadav,Bowler,30,No,RHB,RIGHT ARM Medium
+LSG,Released,Ravi Bishnoi,Bowler,1100,No,RHB,RIGHT ARM Leg Spin
+LSG,Released,Akash Deep,Bowler,800,No,RHB,RIGHT ARM Fast Medium
+LSG,Released,David Miller,Batter,750,Yes,LHB,RIGHT ARM Off Spin
+LSG,Released,Shamar Joseph,Bowler,75,Yes,LHB,RIGHT ARM Fast
+LSG,Released,Aryan Juyal,WK-Batter,30,No,RHB,None
+LSG,Released,Rajvardhan Hangargekar,All-Rounder,30,No,RHB,RIGHT ARM Fast Medium
+LSG,Released,Yuvraj Chaudhary,All-Rounder,30,No,LHB,LEFT ARM Slow Orthodox
+MI,Squad,Jasprit Bumrah,Bowler,1800,No,RHB,RIGHT ARM Fast
+MI,Squad,Hardik Pandya,All-Rounder,1635,No,RHB,RIGHT ARM Fast Medium
+MI,Squad,Suryakumar Yadav,Batter,1635,No,RHB,RIGHT ARM Medium
+MI,Squad,Rohit Sharma,Batter,1630,No,RHB,RIGHT ARM Off Spin
+MI,Squad,Trent Boult,Bowler,1250,Yes,RHB,LEFT ARM Fast
+MI,Squad,Deepak Chahar,Bowler,925,No,RHB,RIGHT ARM Medium
+MI,Squad,Tilak Varma,Batter,800,No,LHB,RIGHT ARM Off Spin
+MI,Squad,Naman Dhir,Batter,525,No,RHB,RIGHT ARM Off Spin
+MI,Squad,Will Jacks,All-Rounder,525,Yes,RHB,RIGHT ARM Off Spin
+MI,Squad,Allah Ghazanfar,Bowler,480,Yes,RHB,RIGHT ARM Off Spin
+MI,Squad,Sherfane Rutherford,Batter,260,Yes,LHB,RIGHT ARM Fast Medium
+MI,Squad,Mitchell Santner,All-Rounder,200,Yes,LHB,LEFT ARM Slow Orthodox
+MI,Squad,Shardul Thakur,All-Rounder,200,No,RHB,RIGHT ARM Medium
+MI,Squad,Ryan Rickelton,WK-Batter,100,Yes,LHB,None
+MI,Squad,Corbin Bosch,All-Rounder,75,Yes,RHB,RIGHT ARM Fast Medium
+MI,Squad,Robin Minz,WK-Batter,65,No,LHB,None
+MI,Squad,Ashwani Kumar,Bowler,30,No,LHB,LEFT ARM Fast Medium
+MI,Squad,Mayank Markande,Bowler,30,No,RHB,RIGHT ARM Leg Spin
+MI,Squad,Raghu Sharma,Bowler,30,No,RHB,RIGHT ARM Leg Spin
+MI,Squad,Raj Angad Bawa,All-Rounder,30,No,LHB,RIGHT ARM Medium
+MI,Released,Mujeeb Ur Rahman,Bowler,200,Yes,RHB,RIGHT ARM Off Spin
+MI,Released,Reece Topley,Bowler,75,Yes,RHB,LEFT ARM Fast
+MI,Released,Lizaad Williams,Bowler,75,Yes,RHB,RIGHT ARM Fast Medium
+MI,Released,Karn Sharma,Bowler,50,No,LHB,RIGHT ARM Leg Spin
+MI,Released,Bevan John Jacobs,Batter,30,Yes,RHB,None
+MI,Released,Shrijith Krishnan,WK-Batter,30,No,LHB,None
+MI,Released,V. Satyanarayana Penmetsa,All-Rounder,30,No,RHB,RIGHT ARM Medium
+MI,Released,Vignesh Puthur,Bowler,30,No,RHB,RIGHT ARM Medium
+PBKS,Squad,Shreyas Iyer,Batter,2675,No,RHB,RIGHT ARM Leg Spin
+PBKS,Squad,Arshdeep Singh,Bowler,1800,No,LHB,LEFT ARM Fast Medium
+PBKS,Squad,Yuzvendra Chahal,Bowler,1800,No,RHB,RIGHT ARM Leg Spin
+PBKS,Squad,Marcus Stoinis,All-Rounder,1100,Yes,RHB,RIGHT ARM Medium
+PBKS,Squad,Marco Jansen,All-Rounder,700,Yes,RHB,LEFT ARM Fast
+PBKS,Squad,Shashank Singh,Batter,550,No,RHB,RIGHT ARM Medium
+PBKS,Squad,Nehal Wadhera,Batter,420,No,LHB,RIGHT ARM Leg Spin
+PBKS,Squad,Prabhsimran Singh,WK-Batter,400,No,RHB,None
+PBKS,Squad,Priyansh Arya,Batter,380,No,LHB,RIGHT ARM Medium
+PBKS,Squad,Mitch Owen,All-Rounder,300,Yes,RHB,RIGHT ARM Medium
+PBKS,Squad,Azmatullah Omarzai,All-Rounder,240,Yes,RHB,RIGHT ARM Fast Medium
+PBKS,Squad,Lockie Ferguson,Bowler,200,Yes,RHB,RIGHT ARM Fast
+PBKS,Squad,Vyshak Vijaykumar,Bowler,180,No,RHB,RIGHT ARM Fast Medium
+PBKS,Squad,Yash Thakur,Bowler,160,No,RHB,RIGHT ARM Fast Medium
+PBKS,Squad,Harpreet Brar,Bowler,150,No,LHB,LEFT ARM Slow Orthodox
+PBKS,Squad,Vishnu Vinod,WK-Batter,95,No,RHB,None
+PBKS,Squad,Xavier Bartlett,Bowler,80,Yes,RHB,RIGHT ARM Fast Medium
+PBKS,Squad,Harnoor Pannu,Batter,30,No,LHB,RIGHT ARM Leg Spin
+PBKS,Squad,Musheer Khan,All-Rounder,30,No,RHB,LEFT ARM Slow Orthodox
+PBKS,Squad,Pyla Avinash,All-Rounder,30,No,RHB,RIGHT ARM Medium
+PBKS,Squad,Suryansh Shedge,All-Rounder,30,No,RHB,RIGHT ARM Medium
+PBKS,Released,Glenn Maxwell,All-Rounder,420,Yes,RHB,RIGHT ARM Off Spin
+PBKS,Released,Josh Inglis,WK-Batter,260,Yes,RHB,None
+PBKS,Released,Aaron Hardie,All-Rounder,125,Yes,RHB,RIGHT ARM Fast Medium
+PBKS,Released,Kuldeep Sen,Bowler,80,No,RHB,RIGHT ARM Fast
+PBKS,Released,Pravin Dubey,Bowler,30,No,RHB,RIGHT ARM Leg Spin
+RR,Squad,Yashaswi Jaiswal,Batter,1800,No,LHB,RIGHT ARM Leg Spin
+RR,Squad,Ravindra Jadeja,All-Rounder,1400,No,LHB,LEFT ARM Slow Orthodox
+RR,Squad,Riyan Parag,Batter,1400,No,RHB,RIGHT ARM Leg Spin
+RR,Squad,Dhruv Jurel,WK-Batter,1400,No,RHB,None
+RR,Squad,Jofra Archer,Bowler,1250,Yes,RHB,RIGHT ARM Fast
+RR,Squad,Shimron Hetmyer,Batter,1100,Yes,LHB,None
+RR,Squad,Tushar Deshpande,Bowler,650,No,LHB,RIGHT ARM Fast Medium
+RR,Squad,Sandeep Sharma,Bowler,400,No,RHB,RIGHT ARM Medium
+RR,Squad,Nandre Burger,Bowler,350,Yes,LHB,LEFT ARM Fast
+RR,Squad,Sam Curran,All-Rounder,240,Yes,LHB,LEFT ARM Fast Medium
+RR,Squad,Kwena Maphaka,Bowler,150,Yes,LHB,LEFT ARM Fast
+RR,Squad,Vaibhav Suryavanshi,Batter,110,No,LHB,LEFT ARM Slow Orthodox
+RR,Squad,Donovan Ferreira,WK-Batter,100,Yes,RHB,RIGHT ARM Off Spin
+RR,Squad,Shubham Dubey,Batter,80,No,LHB,RIGHT ARM Off Spin
+RR,Squad,Yudhvir Charak,All-Rounder,35,No,RHB,RIGHT ARM Medium
+RR,Squad,Lhuan-dre Pretorius,WK-Batter,30,Yes,LHB,None
+RR,Released,Wanindu Hasaranga,All-Rounder,525,Yes,RHB,RIGHT ARM Leg Spin
+RR,Released,Maheesh Theekshana,Bowler,440,Yes,RHB,RIGHT ARM Off Spin
+RR,Released,Fazalhaq Farooqi,Bowler,200,Yes,RHB,LEFT ARM Fast Medium
+RR,Released,Akash Madhwal,Bowler,120,No,RHB,RIGHT ARM Fast Medium
+RR,Released,Ashok Sharma,Bowler,30,No,RHB,RIGHT ARM Fast Medium
+RR,Released,Kumar Kartikeya Singh,Bowler,30,No,RHB,LEFT ARM Slow Unorthodox
+RR,Released,Kunal Rathore,Batter,30,No,LHB,None
+RCB,Squad,Virat Kohli,Batter,2100,No,RHB,RIGHT ARM Medium
+RCB,Squad,Josh Hazlewood,Bowler,1250,Yes,RHB,RIGHT ARM Fast Medium
+RCB,Squad,Phil Salt,WK-Batter,1150,Yes,RHB,None
+RCB,Squad,Rajat Patidar,Batter,1100,No,RHB,RIGHT ARM Off Spin
+RCB,Squad,Jitesh Sharma,WK-Batter,1100,No,RHB,None
+RCB,Squad,Bhuvneshwar Kumar,Bowler,1075,No,RHB,RIGHT ARM Fast Medium
+RCB,Squad,Rasikh Dar,Bowler,600,No,RHB,RIGHT ARM Fast Medium
+RCB,Squad,Krunal Pandya,All-Rounder,575,No,LHB,LEFT ARM Slow Orthodox
+RCB,Squad,Yash Dayal,Bowler,500,No,RHB,LEFT ARM Fast Medium
+RCB,Squad,Tim David,Batter,300,Yes,RHB,RIGHT ARM Off Spin
+RCB,Squad,Jacob Bethell,All-Rounder,260,Yes,LHB,LEFT ARM Slow Orthodox
+RCB,Squad,Suyash Sharma,Bowler,260,No,RHB,RIGHT ARM Leg Spin
+RCB,Squad,Devdutt Padikkal,Batter,200,No,LHB,RIGHT ARM Off Spin
+RCB,Squad,Nuwan Thushara,Bowler,160,Yes,RHB,RIGHT ARM Fast Medium
+RCB,Squad,Romario Shepherd,All-Rounder,150,Yes,RHB,RIGHT ARM Fast Medium
+RCB,Squad,Swapnil Singh,All-Rounder,50,No,RHB,LEFT ARM Slow Orthodox
+RCB,Squad,Abhinandan Singh,Batter,30,No,RHB,RIGHT ARM Medium
+RCB,Released,Liam Livingstone,All-Rounder,875,Yes,RHB,RIGHT ARM Leg Spin
+RCB,Released,Lungisani Ngidi,Bowler,100,Yes,RHB,RIGHT ARM Fast
+RCB,Released,Mayank Agarwal,Batter,100,No,RHB,RIGHT ARM Off Spin
+RCB,Released,Manoj Bhandage,All-Rounder,30,No,LHB,RIGHT ARM Medium
+RCB,Released,Mohit Rathee,All-Rounder,30,No,RHB,RIGHT ARM Leg Spin
+RCB,Released,Swastik Chhikara,Batter,30,No,RHB,RIGHT ARM Off Spin
+SRH,Squad,Heinrich Klaasen,WK-Batter,2300,Yes,RHB,None
+SRH,Squad,Pat Cummins,Bowler,1800,Yes,RHB,RIGHT ARM Fast
+SRH,Squad,Abhishek Sharma,All-Rounder,1400,No,LHB,LEFT ARM Slow Orthodox
+SRH,Squad,Travis Head,Batter,1400,Yes,LHB,RIGHT ARM Off Spin
+SRH,Squad,Ishan Kishan,WK-Batter,1125,No,LHB,None
+SRH,Squad,Harshal Patel,Bowler,800,No,RHB,RIGHT ARM Medium
+SRH,Squad,Nitish Kumar Reddy,All-Rounder,600,No,RHB,RIGHT ARM Fast Medium
+SRH,Squad,Eshan Malinga,Bowler,120,Yes,RHB,RIGHT ARM Fast
+SRH,Squad,Jaydev Unadkat,Bowler,100,No,RHB,LEFT ARM Fast Medium
+SRH,Squad,Brydon Carse,Bowler,100,Yes,RHB,RIGHT ARM Fast
+SRH,Squad,Kamindu Mendis,All-Rounder,75,Yes,LHB,RIGHT ARM Off Spin
+SRH,Squad,Zeeshan Ansari,Bowler,40,No,RHB,RIGHT ARM Leg Spin
+SRH,Squad,Aniket Verma,Batter,30,No,LHB,LEFT ARM Slow Orthodox
+SRH,Squad,Harsh Dubey,All-Rounder,30,No,LHB,LEFT ARM Slow Orthodox
+SRH,Squad,Smaran Ravichandran,Batter,30,No,LHB,RIGHT ARM Off Spin
+SRH,Released,Abhinav Manohar,Batter,320,No,RHB,RIGHT ARM Leg Spin
+SRH,Released,Rahul Chahar,Bowler,320,No,RHB,RIGHT ARM Leg Spin
+SRH,Released,Adam Zampa,Bowler,240,Yes,RHB,RIGHT ARM Leg Spin
+SRH,Released,Simarjeet Singh,Bowler,150,No,RHB,RIGHT ARM Fast Medium
+SRH,Released,Wiaan Mulder,All-Rounder,75,Yes,RHB,RIGHT ARM Medium
+SRH,Released,Atharva Taide,Batter,30,No,LHB,LEFT ARM Slow Orthodox
+SRH,Released,Sachin Baby,Batter,30,No,LHB,RIGHT ARM Off Spin
